@@ -7,13 +7,18 @@
     },
     {
       "source": "/depot",
-      "destination": "/depot/",
+      "destination": "/mint/depot/",
+      "permanent": false
+    },
+    {
+      "source": "/mint/depot",
+      "destination": "/mint/depot/",
       "permanent": false
     }
   ],
   "rewrites": [
     {
-      "source": "/((?!api/|doaf/|depot/).*)",
+      "source": "/((?!api/|doaf/|mint/depot/).*)",
       "destination": "/index.html"
     }
   ],
@@ -28,7 +33,7 @@
       ]
     },
     {
-      "source": "/depot/(.*)",
+      "source": "/mint/depot/(.*)",
       "headers": [
         {
           "key": "Cache-Control",

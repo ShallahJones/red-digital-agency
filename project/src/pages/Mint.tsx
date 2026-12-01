@@ -1,42 +1,13 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { Link } from "react-router-dom";
 
-const TARGET_UTC = Date.UTC(2026, 8, 23, 21, 30, 0); // Sep 23 2026, 5:30 PM EDT (UTC-4)
+// Same sample the home carousel uses, pulled from the mint export.
+const PFP_IDS = [1286, 521, 1884, 573, 143, 789, 1921, 491, 1564, 476, 1888, 841, 765, 723, 241, 1366, 281, 381, 1504, 538, 1543, 1818, 1841, 1926];
 
-const TARGET_DATE_STR = "SEP 23 2026 · 5:30 PM ET";
-
-function pad2(n: number): string {
-  return String(n).padStart(2, "0");
-}
+const NL_3D = "https://modonova.xyz/latch/neurolatch.html?id=1";
 
 export default function Mint() {
-  const [time, setTime] = useState({ d: "00", h: "00", m: "00", s: "00", live: false });
-  const [glitching, setGlitching] = useState(false);
-
-  useEffect(() => {
-    function tick() {
-      const now = Date.now();
-      let s = Math.floor((TARGET_UTC - now) / 1000);
-      const live = s <= 0;
-      if (s < 0) s = 0;
-      const d = Math.floor(s / 86400); s %= 86400;
-      const h = Math.floor(s / 3600); s %= 3600;
-      const m = Math.floor(s / 60);
-      const sec = s % 60;
-
-      setTime({ d: pad2(d), h: pad2(h), m: pad2(m), s: pad2(sec), live });
-    }
-    tick();
-    const id = setInterval(tick, 1000);
-
-    // periodic glitch flicker on the digits — visual only, numbers stay real
-    const glitchId = setInterval(() => {
-      setGlitching(true);
-      setTimeout(() => setGlitching(false), 180);
-    }, 4000);
-
-    return () => { clearInterval(id); clearInterval(glitchId); };
-  }, []);
+  const [show3d, setShow3d] = useState(false);
 
   return (
     <div className="page-wrap">
@@ -48,28 +19,61 @@ export default function Mint() {
             </Link>
           </div>
           <h2 className="section-h">MINT</h2>
-          <p className="section-p">Countdown to mint day locked. Timestamp absolute. Eastern Time.</p>
-          <div className="screen-card">
-            <div className={`cd${glitching ? " cd-glitch" : ""}`} role="group" aria-label="Countdown">
-              <div className="box"><span>{time.d}</span><em>DAYS</em></div>
-              <div className="box"><span>{time.h}</span><em>HOURS</em></div>
-              <div className="box"><span>{time.m}</span><em>MIN</em></div>
-              <div className="box"><span>{time.s}</span><em>SEC</em></div>
+          <p className="section-p">MADJACKET on Robinhood Chain. Every one found a wallet. Neurolatch is next.</p>
+
+          {/* 01 · PFPs: sold out */}
+          <div className="mint-sec"><i>01</i><h3>MADJACKET · RH</h3><span>Robinhood Chain</span></div>
+          <div className="screen-card mint-sold">
+            <div className="mint-sold-big">SOLD OUT</div>
+            <div className="mint-sold-sub">1,999 / 1,999 · MINTED OUT · SEP 23 2026</div>
+          </div>
+          <div className="pfp-grid" aria-label="A sample of the sold-out MADJACKET collection">
+            {PFP_IDS.map((id) => (
+              <div className="pfp-cell" key={id}>
+                <img src={`/pfp/rh/${id}.png`} alt={`MADJACKET #${id}`} loading="lazy" />
+                <span className="pfp-stamp">SOLD OUT</span>
+                <em>#{id}</em>
+              </div>
+            ))}
+          </div>
+          <div className="mint-opensea-row">
+            <a className="wl-btn wl-btn--ghost dossier-opensea" href="https://opensea.io/collection/madjacket-rh/" target="_blank" rel="noopener noreferrer">
+              VIEW ON OPENSEA → <span className="wl-blink">_</span>
+            </a>
+          </div>
+
+          {/* 02 · Neurolatch */}
+          <div className="mint-sec"><i>02</i><h3>NEUROLATCH V2</h3><span>Soulbound · one per holder</span></div>
+          <div className="nl-card">
+            <div className="nl-view">
+              {show3d ? (
+                <iframe title="Neurolatch 3D" src={NL_3D} loading="lazy" />
+              ) : (
+                <img src="/neurolatch/neurolatch.jpg" alt="Neurolatch, model TCT-D3" />
+              )}
             </div>
-            <div className="seat">
-              <div>{time.live ? "SOLD OUT" : `TARGET · ${TARGET_DATE_STR}`}</div>
+            <div className="nl-body">
+              <div className="nl-tag">TERRA COGNITA HOLDINGS · TCT-D3</div>
+              <p>A pocket transceiver mailed to every MADJACKET holder. Bound to the wallet that receives it. The screen flashes red when something needs you. Each unit has its own serial, its own voice greeting and its own stats.</p>
+              <ul>
+                <li>Airdrop: free, one per holder wallet</li>
+                <li>Soulbound · Robinhood Chain</li>
+                <li>Perks in the game by original serial</li>
+              </ul>
+              <button className="wl-btn" onClick={() => setShow3d((v) => !v)}>
+                {show3d ? "BACK TO STILL" : "VIEW IN 3D"}
+              </button>
             </div>
           </div>
 
-          <div className="mint-opensea-row">
-            <a
-              className="wl-btn wl-btn--ghost dossier-opensea"
-              href="https://opensea.io/collection/madjacket-rh/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              VIEW ON OPENSEA → <span className="wl-blink">_</span>
-            </a>
+          {/* 03 · Depot */}
+          <div className="mint-sec"><i>03</i><h3>E-WASTE DEPOT</h3><span>Cortex City Dept. of Sanitation</span></div>
+          <div className="screen-card depot-card">
+            <div>
+              <div className="nl-tag">OP: YESTERDAY'S MODEL</div>
+              <p>The old TCT-D3 is discontinued. Drop it in the bin, get the TCT-D3R, and bank XP by your original serial. No receipt, no refund. There is a receipt.</p>
+            </div>
+            <a className="wl-btn depot-btn" href="/mint/depot/">ENTER THE DEPOT →</a>
           </div>
         </div>
       </section>
@@ -80,7 +84,6 @@ export default function Mint() {
           <div><Link to="/" style={{ color: "rgba(240,240,240,.25)", textDecoration: "none" }}>HOME</Link></div>
         </div>
       </footer>
-
     </div>
   );
 }

@@ -4,17 +4,31 @@
       "source": "/doaf",
       "destination": "/doaf/",
       "permanent": false
+    },
+    {
+      "source": "/depot",
+      "destination": "/depot/",
+      "permanent": false
     }
   ],
   "rewrites": [
     {
-      "source": "/((?!api/|doaf/).*)",
+      "source": "/((?!api/|doaf/|depot/).*)",
       "destination": "/index.html"
     }
   ],
   "headers": [
     {
       "source": "/doaf/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/depot/(.*)",
       "headers": [
         {
           "key": "Cache-Control",

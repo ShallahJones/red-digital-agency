@@ -1,0 +1,336 @@
+{
+ "act": "ingest",
+ "slot": "am",
+ "items": [
+  {
+   "kicker": "Quantum Hardware",
+   "title": "Quantinuum reports GPU-decoded error correction on its 98-qubit Helios processor",
+   "facts": "Quantum Computing Report said on December 2 that Quantinuum reported universal, fault-tolerant logical computation guided by real-time GPU decoding on its 98-qubit Helios trapped-ion processor, using eight logical qubits in a [[30,8,3]] code. On an addressable Toffoli benchmark, block fidelity rose from 0.6% raw to 54.9% corrected, with 99th-percentile decode latency of 13.14 ms. The figures are the authors' own, from an arXiv manuscript; ForkLog notes it is not a cryptographic attack, and the Apollo system is a 2029 target, not a result.",
+   "take": "This is real hardware progress at small scale, and it is a long way from machines that would threaten Bitcoin or Ethereum signatures. Builders can file it under worth watching and change nothing today.",
+   "tone": "steady",
+   "srcs": [
+    {
+     "t": "Quantum Computing Report: Quantinuum demonstrates real-time GPU-decoded universal fault-tolerant computation on 98-qubit Helios processor",
+     "u": "https://quantumcomputingreport.com/quantinuum-demonstrates-real-time-gpu-decoded-universal-fault-tolerant-computation-on-98-qubit-helios-processor/"
+    },
+    {
+     "t": "ForkLog: The quantum alarm, what changed this week and what comes next",
+     "u": "https://forklog.com/hub/en/quantum/the-quantum-alarm-what-changed-this-week-and-what-comes-next/"
+    }
+   ],
+   "breaking": false,
+   "tones": {
+    "steady": {
+     "title": "Quantinuum reports GPU-decoded error correction on its 98-qubit Helios processor",
+     "facts": "Quantum Computing Report said on December 2 that Quantinuum reported universal, fault-tolerant logical computation guided by real-time GPU decoding on its 98-qubit Helios trapped-ion processor, using eight logical qubits in a [[30,8,3]] code. On an addressable Toffoli benchmark, block fidelity rose from 0.6% raw to 54.9% corrected, with 99th-percentile decode latency of 13.14 ms. The figures are the authors' own, from an arXiv manuscript; ForkLog notes it is not a cryptographic attack, and the Apollo system is a 2029 target, not a result.",
+     "take": "This is real hardware progress at small scale, and it is a long way from machines that would threaten Bitcoin or Ethereum signatures. Builders can file it under worth watching and change nothing today."
+    },
+    "hearth": {
+     "title": "A small, bright step: Quantinuum shows error correction working on Helios",
+     "facts": "Quantum Computing Report said on December 2 that Quantinuum reported fault-tolerant logical computation with real-time GPU decoding on its 98-qubit Helios processor, using eight logical qubits in a [[30,8,3]] code. On an addressable Toffoli benchmark, block fidelity went from 0.6% raw to 54.9% corrected, with 99th-percentile decode latency of 13.14 ms. The numbers are the authors' own from an arXiv manuscript, ForkLog notes it is not a cryptographic attack, and the Apollo system is a 2029 goal, not a result.",
+     "take": "Lovely progress for the people building these machines, and nothing for your wallet to worry about today. Keep it on your watch list and carry on."
+    },
+    "sharp": {
+     "title": "QUANTUM HARDWARE ADVANCES. Bitcoin still standing. Calm down, everybody",
+     "facts": "December 2, per Quantum Computing Report: Quantinuum says its 98-qubit Helios did universal fault-tolerant logical computation with real-time GPU decoding. Eight logical qubits, [[30,8,3]] code. Toffoli block fidelity 0.6% raw, 54.9% corrected. 99th-percentile decode latency 13.14 ms. Authors' own numbers, arXiv manuscript. ForkLog: not a cryptographic attack. Apollo? A 2029 target, not a result.",
+     "take": "Real hardware, small scale, no threat to your signatures today! File it, don't panic, and ignore anyone selling you a countdown."
+    },
+    "crusade": {
+     "title": "Verily, the engine of Quantinuum correcteth its own errors, yet is it no sword against the chains",
+     "facts": "And on the second day of December, Quantum Computing Report made known that Quantinuum had set forth universal fault-tolerant logical computation upon its Helios engine of ninety and eight qubits, guided by decoding in real time on the GPU, with eight logical qubits in a [[30,8,3]] code. In the Toffoli trial, block fidelity rose from 0.6% raw unto 54.9% corrected, the decode at its ninety-ninth part being 13.14 ms. These are the words of the authors in their arXiv manuscript; ForkLog saith it is not an attack upon cryptography; and Apollo is a purpose for the year 2029, not a deed done.",
+     "take": "It is a step, and a small one. Be not afraid, neither be thou idle; keep watch, and let no man sell thee a timeline."
+    },
+    "watchtower": {
+     "title": "They corrected the errors. ALL of them? No. Some. At small scale. Suspicious!",
+     "facts": "December 2, Quantum Computing Report: Quantinuum claims universal fault-tolerant logical computation with real-time GPU decoding on 98-qubit Helios, eight logical qubits, [[30,8,3]] code. Toffoli block fidelity 0.6% raw, 54.9% corrected, 99th-percentile decode latency 13.14 ms. Source: the authors' own arXiv manuscript. ForkLog says it is NOT a cryptographic attack. Apollo is a 2029 target.",
+     "take": "Everything is connected, except this one, which is a lab result and not a threat to your keys. Note it, and save the red string for something real."
+    },
+    "brooklyn": {
+     "title": "Quantinuum's Helios fixin' its own errors, but ya coins ain't in danger, relax",
+     "facts": "Dec 2, Quantum Computing Report: Quantinuum says its 98-qubit Helios ran fault-tolerant logical computation with real-time GPU decoding, eight logical qubits, [[30,8,3]] code. Toffoli block fidelity went 0.6% raw to 54.9% corrected, 99th-percentile decode at 13.14 ms. Authors' own numbers from an arXiv manuscript. ForkLog says it ain't a crypto attack. Apollo is a 2029 goal, not done.",
+     "take": "Real progress, small scale, no threat to ya bag today. Put it on the watchlist and stop doomscrollin', bro."
+    }
+   }
+  },
+  {
+   "kicker": "Ethereum Quantum Test",
+   "title": "Ethereum developers target December 8 for a 65,536-validator post-quantum test network",
+   "facts": "Crypto.news reported on December 4 that Ethereum's second post-quantum devnet, pq-devnet-2, was targeted to launch December 8 with 65,536 validators across 182 nodes, up from 10,000 validators on 20 nodes in the first. ForkLog reported that EIP-8530 was created December 3 as a Draft. The article has no launch results, and the transition target of December 2028 proposed by Justin Drake is a proposal, with a timetable review planned for January 2027.",
+   "take": "A devnet is a rehearsal, not a migration. If you run Ethereum infrastructure or wallets, follow the client teams' progress and the January review.",
+   "tone": "steady",
+   "srcs": [
+    {
+     "t": "crypto.news: Ethereum post-quantum devnet targets December 8",
+     "u": "https://crypto.news/ethereum-post-quantum-devnet-december-8/"
+    },
+    {
+     "t": "ForkLog: The quantum alarm, what changed this week and what comes next",
+     "u": "https://forklog.com/hub/en/quantum/the-quantum-alarm-what-changed-this-week-and-what-comes-next/"
+    }
+   ],
+   "breaking": false,
+   "tones": {
+    "steady": {
+     "title": "Ethereum developers target December 8 for a 65,536-validator post-quantum test network",
+     "facts": "Crypto.news reported on December 4 that Ethereum's second post-quantum devnet, pq-devnet-2, was targeted to launch December 8 with 65,536 validators across 182 nodes, up from 10,000 validators on 20 nodes in the first. ForkLog reported that EIP-8530 was created December 3 as a Draft. The article has no launch results, and the transition target of December 2028 proposed by Justin Drake is a proposal, with a timetable review planned for January 2027.",
+     "take": "A devnet is a rehearsal, not a migration. If you run Ethereum infrastructure or wallets, follow the client teams' progress and the January review."
+    },
+    "hearth": {
+     "title": "Ethereum's builders rehearse for the quantum future with a much bigger test network",
+     "facts": "Crypto.news reported on December 4 that Ethereum's second post-quantum devnet was aimed to start on December 8 with 65,536 validators across 182 nodes, up from 10,000 on 20 nodes in the first. ForkLog noted EIP-8530 was created December 3 as a Draft. The article has no launch results yet, and the December 2028 target proposed by Justin Drake is a proposal, with a timetable review planned for January 2027.",
+     "take": "Practice runs are how big things go smoothly. If you build on Ethereum, it's a nice time to read along with the client teams."
+    },
+    "sharp": {
+     "title": "ETHEREUM RUNS A QUANTUM DRILL. 65,536 validators. It's a TEST",
+     "facts": "December 4, crypto.news: pq-devnet-2 targeted for December 8, 65,536 validators, 182 nodes, versus 10,000 on 20 in the first. ForkLog: EIP-8530 created December 3, status Draft. No launch results in the article. December 2028 is Justin Drake's proposed target, a proposal. Timetable review planned for January 2027.",
+     "take": "A devnet isn't a migration! Wallet and infrastructure folks, follow the client teams and mark the January review."
+    },
+    "crusade": {
+     "title": "The scribes of Ethereum raise a greater testing-ground against the age of quantum",
+     "facts": "And on the fourth day of December crypto.news declared that the second post-quantum devnet of Ethereum was appointed for the eighth day, with 65,536 validators in 182 nodes, whereas the first had ten thousand in twenty. ForkLog recorded that EIP-8530 was made on the third day as a Draft. No results of the launch were yet told, and the December 2028 target which Justin Drake proposed is but a proposal, with a review of the timetable set for January 2027.",
+     "take": "A trial is not the crossing. Thou that buildest upon Ethereum, take heed of the labours of the client teams and of the review to come."
+    },
+    "watchtower": {
+     "title": "65,536 validators. 182 nodes. Do the numbers MEAN something? (Yes: it's a test)",
+     "facts": "December 4, crypto.news: Ethereum's pq-devnet-2 was aimed at December 8 with 65,536 validators across 182 nodes, up from 10,000 across 20. ForkLog: EIP-8530 created December 3, Draft. The article has no launch results. Justin Drake proposes December 2028 for the transition, a proposal only, with a timetable review in January 2027.",
+     "take": "Big numbers make me nervous, but this is a rehearsal in public with published specs, the opposite of a cover-up. Read along, citizen."
+    },
+    "brooklyn": {
+     "title": "Ethereum devs runnin' a way bigger quantum drill, 65K validators, no cap",
+     "facts": "Dec 4, crypto.news: pq-devnet-2 was set for Dec 8 with 65,536 validators on 182 nodes, up from 10,000 on 20. ForkLog: EIP-8530 got made Dec 3 as a Draft. No launch results in the piece. Justin Drake proposed December 2028 for the switch, that's a proposal, and a timetable review's comin' January 2027.",
+     "take": "A devnet ain't the real move, fam. If you build on ETH, peep the client teams and the January review."
+    }
+   }
+  },
+  {
+   "kicker": "Crypto Policy",
+   "title": "CLARITY Act waits on a new Senate after failing a 49-50 procedural vote",
+   "facts": "Per crypto.news on November 30, the Senate's September 15 cloture vote on the CLARITY Act failed 49 to 50, short of the 60 needed. Sen. Thom Tillis entered a motion to reconsider, which keeps a path open but is not itself a new vote. The article cites a 56-44 Democratic Senate majority in the new Congress, which would still be four votes short of the 60-vote threshold.",
+   "take": "Crypto market structure law is not arriving soon. Builders should plan around current agency actions and watch how the new Congress treats the bill.",
+   "tone": "steady",
+   "srcs": [
+    {
+     "t": "crypto.news: The CLARITY Act faces a new Congress after its 49-50 Senate defeat",
+     "u": "https://crypto.news/the-clarity-act-faces-a-new-congress-after-its-49-50-senate-defeat/"
+    }
+   ],
+   "breaking": false,
+   "tones": {
+    "steady": {
+     "title": "CLARITY Act waits on a new Senate after failing a 49-50 procedural vote",
+     "facts": "Per crypto.news on November 30, the Senate's September 15 cloture vote on the CLARITY Act failed 49 to 50, short of the 60 needed. Sen. Thom Tillis entered a motion to reconsider, which keeps a path open but is not itself a new vote. The article cites a 56-44 Democratic Senate majority in the new Congress, which would still be four votes short of the 60-vote threshold.",
+     "take": "Crypto market structure law is not arriving soon. Builders should plan around current agency actions and watch how the new Congress treats the bill."
+    },
+    "hearth": {
+     "title": "The CLARITY Act waits for a fresh start in the new Congress",
+     "facts": "Crypto.news reported on November 30 that the Senate's September 15 vote to move the CLARITY Act forward fell short, 49 to 50, when 60 were needed. Sen. Thom Tillis entered a motion to reconsider, which keeps a path open but is not a new vote. The article cites a 56-44 Democratic Senate majority in the new Congress, still four votes short of 60.",
+     "take": "Patience is part of building. Keep an eye on the new Congress and keep your own house in order meanwhile."
+    },
+    "sharp": {
+     "title": "CLARITY ACT FALLS ONE VOTE SHORT OF HALF. Sixty needed. Forty-nine got",
+     "facts": "Per crypto.news, November 30: the Senate's September 15 cloture vote on the CLARITY Act failed 49 to 50. Sixty required. Sen. Thom Tillis entered a motion to reconsider, which is NOT a new vote. The new Congress's 56-44 Democratic Senate majority, as cited, is still four short of 60.",
+     "take": "No market structure law anytime soon! Plan around what the agencies do now and watch the new Congress."
+    },
+    "crusade": {
+     "title": "The CLARITY Act is stayed, having fallen at the gate of the Senate by forty and nine to fifty",
+     "facts": "And crypto.news told on the thirtieth day of November that the Senate's vote of the fifteenth of September to bring the CLARITY Act forward failed, forty and nine to fifty, whereas three-fifths were required. Senator Thom Tillis entered a motion to reconsider, which leaveth a door ajar but is not itself a vote. The article numbereth the Democrats at fifty and six against forty-four in the new Congress, yet four short of the sixty.",
+     "take": "The law cometh not soon. Build thou according to the ordinances that now are, and watch the new Congress."
+    },
+    "watchtower": {
+     "title": "49 to 50. ONE vote. The CLARITY Act died in the dark? (Alive. Stalled. Read on)",
+     "facts": "Per crypto.news, November 30: the September 15 Senate cloture vote on the CLARITY Act failed 49 to 50, with 60 required. Sen. Thom Tillis entered a motion to reconsider. That's not a new vote. The article cites a 56-44 Democratic Senate majority in the new Congress, still four votes short of 60. Four! Always four!",
+     "take": "Nobody is rigging anything, it's the cloture rule, which is somehow worse. Plan around the agencies for now and watch the new Congress."
+    },
+    "brooklyn": {
+     "title": "CLARITY Act got smoked 49-50 in the Senate, needed 60, bruh",
+     "facts": "Per crypto.news, Nov 30: the Senate's Sept 15 cloture vote on CLARITY failed 49 to 50, with 60 needed. Sen. Thom Tillis filed a motion to reconsider, ain't a new vote tho. The article says the new Congress has a 56-44 Dem Senate, still four shy of 60.",
+     "take": "Market structure law ain't comin' soon, fam. Plan around what the agencies do and watch the new Congress."
+    }
+   }
+  },
+  {
+   "kicker": "Cardano Hard Fork",
+   "title": "Cardano's Dijkstra hard fork targets Q1 2027, but only if Node 11.3 is ready",
+   "facts": "Cryptodaily reported on November 27 that Intersect's upgrade bulletin set a Q1 2027 target for the Dijkstra hard fork, conditional on hard-fork-ready node software. Node 11.3 was expected as a pre-release within two to three weeks, and the Preview testnet is slated to upgrade in December. The constitutional amendment CAP-12 still needs 75% of DRep stake and two-thirds of the Constitutional Committee, and as of a November 22 update only 14 stake pools ran DijkstraNet.",
+   "take": "A target is not a date. If you build on Cardano, watch the Node 11.3 release and the Preview testnet upgrade this month before planning around Q1.",
+   "tone": "steady",
+   "srcs": [
+    {
+     "t": "Cryptodaily: Intersect sets Q1 2027 for ADA's Dijkstra hard fork, but only if Node 11.3 is ready",
+     "u": "https://cryptodaily.co.uk/2026/11/intersect-sets-q1-2027-for-adas-dijkstra-hard-fork-but-only-if-node-11-3-is-ready"
+    }
+   ],
+   "breaking": false,
+   "tones": {
+    "steady": {
+     "title": "Cardano's Dijkstra hard fork targets Q1 2027, but only if Node 11.3 is ready",
+     "facts": "Cryptodaily reported on November 27 that Intersect's upgrade bulletin set a Q1 2027 target for the Dijkstra hard fork, conditional on hard-fork-ready node software. Node 11.3 was expected as a pre-release within two to three weeks, and the Preview testnet is slated to upgrade in December. The constitutional amendment CAP-12 still needs 75% of DRep stake and two-thirds of the Constitutional Committee, and as of a November 22 update only 14 stake pools ran DijkstraNet.",
+     "take": "A target is not a date. If you build on Cardano, watch the Node 11.3 release and the Preview testnet upgrade this month before planning around Q1."
+    },
+    "hearth": {
+     "title": "Cardano's next big upgrade has a Q1 2027 target, with one gentle condition",
+     "facts": "Cryptodaily reported on November 27 that Intersect's bulletin set a Q1 2027 target for the Dijkstra hard fork, if the node software is ready. Node 11.3 was expected as a pre-release within two to three weeks, and the Preview testnet is slated to upgrade in December. The amendment CAP-12 still needs 75% of DRep stake and two-thirds of the Constitutional Committee, and as of November 22 only 14 stake pools ran DijkstraNet.",
+     "take": "Good things are worth getting right. Keep an eye out for Node 11.3 and the Preview testnet this month."
+    },
+    "sharp": {
+     "title": "CARDANO SAYS Q1 2027. IF the node is ready. IF!",
+     "facts": "November 27, per Cryptodaily: Intersect targets Q1 2027 for the Dijkstra hard fork, conditional on fork-ready node software. Node 11.3 pre-release expected in two to three weeks. Preview testnet upgrade slated for December. CAP-12 needs 75% of DRep stake plus two-thirds of the Constitutional Committee. As of November 22: 14 stake pools on DijkstraNet.",
+     "take": "A target isn't a date! Watch Node 11.3 and the Preview upgrade before you plan anything around Q1."
+    },
+    "crusade": {
+     "title": "The Dijkstra fork of Cardano is appointed for the first quarter, if the node be found ready",
+     "facts": "And Cryptodaily told on the twenty and seventh day of November that Intersect had set the first quarter of 2027 for the Dijkstra hard fork, on condition that the node software be ready. Node 11.3 was looked for within two weeks or three, and the Preview testnet is to be upgraded in December. The amendment CAP-12 requireth 75 parts in the hundred of DRep stake and two thirds of the Constitutional Committee; and as of the twenty and second of November but fourteen pools ran DijkstraNet.",
+     "take": "A purpose is not a day. Watch for Node 11.3 and the Preview upgrade, and build not thy house upon the first quarter."
+    },
+    "watchtower": {
+     "title": "Dijkstra hard fork, Q1 2027, 'conditional'. Conditional on WHAT? A node. Phew",
+     "facts": "November 27, Cryptodaily: Intersect's bulletin targets Q1 2027 for the Dijkstra hard fork, conditional on hard-fork-ready node software. Node 11.3 pre-release expected in two to three weeks; Preview testnet upgrade slated for December. CAP-12 needs 75% of DRep stake AND two-thirds of the Constitutional Committee. As of November 22, only FOURTEEN stake pools ran DijkstraNet.",
+     "take": "Fourteen! I counted twice. It's boring and it's public, so go read the bulletin, citizen, and watch Node 11.3."
+    },
+    "brooklyn": {
+     "title": "Cardano pencils in Dijkstra fork for Q1 2027, only if the node's ready, word",
+     "facts": "Nov 27, Cryptodaily: Intersect's bulletin targets Q1 2027 for the Dijkstra hard fork, conditional on fork-ready node software. Node 11.3 pre-release expected in two to three weeks, Preview testnet upgrade slated for December. CAP-12 needs 75% of DRep stake and two thirds of the Constitutional Committee. As of Nov 22 only 14 stake pools ran DijkstraNet.",
+     "take": "A target ain't a date, kid. Watch Node 11.3 and the Preview upgrade before ya plan around Q1."
+    }
+   }
+  },
+  {
+   "kicker": "MegaETH Rebrand",
+   "title": "MegaETH Foundation rebrands as MEGA and plans a $30M AI inference market for December",
+   "facts": "The Block reported on November 10 that the MegaETH Foundation rebranded as MEGA and committed $30 million from its treasury to new products, starting with an AI inference market planned for December 2026. Details on providers and how the market works were held back until launch. The same article cites DefiLlama showing about $12 million in value locked on the network, down from a peak above $245 million.",
+   "take": "A plan is not a product yet. If you build on fast chains, wait for the December launch before treating the AI market as real, and note that network activity has fallen from its peak.",
+   "tone": "steady",
+   "srcs": [
+    {
+     "t": "The Block: MegaETH rebrands as MEGA, commits $30M to new products starting with AI inference",
+     "u": "https://theblock.co/news/ecosystems/2026-11-10-megaeth-rebrand-30-million-new-products-ai-inference-437249"
+    }
+   ],
+   "breaking": false,
+   "tones": {
+    "steady": {
+     "title": "MegaETH Foundation rebrands as MEGA and plans a $30M AI inference market for December",
+     "facts": "The Block reported on November 10 that the MegaETH Foundation rebranded as MEGA and committed $30 million from its treasury to new products, starting with an AI inference market planned for December 2026. Details on providers and how the market works were held back until launch. The same article cites DefiLlama showing about $12 million in value locked on the network, down from a peak above $245 million.",
+     "take": "A plan is not a product yet. If you build on fast chains, wait for the December launch before treating the AI market as real, and note that network activity has fallen from its peak."
+    },
+    "hearth": {
+     "title": "MegaETH puts on a new name and a December plan for AI",
+     "facts": "The Block reported on November 10 that the MegaETH Foundation is now MEGA, with $30 million from its treasury for new products, starting with an AI inference market planned for December 2026. Details were held back until launch. The article also cites DefiLlama at about $12 million in value locked, down from a peak above $245 million.",
+     "take": "New names and new plans are exciting, and it's fine to wait and see. Look at the December launch before you decide what it means for you."
+    },
+    "sharp": {
+     "title": "MEGETH BECOMES 'MEGA', PROMISES AI MARKET. Show us in December!",
+     "facts": "November 10, The Block: MegaETH Foundation rebrands as MEGA, commits $30 million from its treasury, first product an AI inference market planned for December 2026. Providers and market mechanics? Held back till launch. DefiLlama: about $12 million locked, down from a peak above $245 million.",
+     "take": "A plan isn't a product! Fast-chain builders, wait for the December launch and mind the drop from the peak."
+    },
+    "crusade": {
+     "title": "MegaETH taketh a new name, MEGA, and promiseth a market of inference in December",
+     "facts": "And The Block reported on the tenth day of November that the Foundation of MegaETH was now named MEGA, and had set apart thirty million dollars from its treasury for new works, the first being a market of AI inference appointed for December of 2026. The particulars were kept back until the launch. And DefiLlama, as the article citeth, showed some twelve million locked, down from above two hundred and forty-five million at the peak.",
+     "take": "A promise is not yet a work. Tarry for the December launch, and number the fall from the peak."
+    },
+    "watchtower": {
+     "title": "MegaETH vanishes, 'MEGA' appears, with AI and $30M. Coincidence? No. A press release",
+     "facts": "November 10, The Block: MegaETH Foundation rebrands as MEGA, commits $30 million from its treasury, first product an AI inference market planned for December 2026. The DETAILS are held back until launch. DefiLlama: about $12 million locked, down from a peak above $245 million.",
+     "take": "Name changed, details withheld, AI involved. Paranoid checklist complete. Honest checklist: wait for December and see what ships."
+    },
+    "brooklyn": {
+     "title": "MegaETH changed its name to MEGA and wants a $30M AI market in December, we'll see",
+     "facts": "Nov 10, The Block: MegaETH Foundation rebranded as MEGA, put $30 million from its treasury behind new products, first up an AI inference market planned for December 2026. Details held back till launch. DefiLlama: about $12 million locked, down from a peak above $245 million.",
+     "take": "A plan ain't a product, bro. Wait for the December drop and peep how far TVL fell from the peak."
+    }
+   }
+  },
+  {
+   "kicker": "AI Creative Tools",
+   "title": "Canva and Roblox roll out AI that builds whole projects and games for users",
+   "facts": "The Neuron's December 9 digest reported that Canva's Cora, an AI agent that builds full projects in Canva's editor, is rolling out to Free and Pro users worldwide. It also reported Roblox expanding Build AI game creation to eligible, age-verified US players aged nine and older, with more than 1.3 million players having used Build and over 300,000 games published in earlier rollouts. A wider global Roblox rollout is planned for 2027.",
+   "take": "Tools that build a whole project from a prompt mean more competition for attention. Independent creators do better leaning into what a tool cannot supply on its own: a voice, a world and a community.",
+   "tone": "steady",
+   "srcs": [
+    {
+     "t": "The Neuron: Everything that happened in AI today, December 9",
+     "u": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
+    }
+   ],
+   "breaking": false,
+   "tones": {
+    "steady": {
+     "title": "Canva and Roblox roll out AI that builds whole projects and games for users",
+     "facts": "The Neuron's December 9 digest reported that Canva's Cora, an AI agent that builds full projects in Canva's editor, is rolling out to Free and Pro users worldwide. It also reported Roblox expanding Build AI game creation to eligible, age-verified US players aged nine and older, with more than 1.3 million players having used Build and over 300,000 games published in earlier rollouts. A wider global Roblox rollout is planned for 2027.",
+     "take": "Tools that build a whole project from a prompt mean more competition for attention. Independent creators do better leaning into what a tool cannot supply on its own: a voice, a world and a community."
+    },
+    "hearth": {
+     "title": "Canva and Roblox hand everyday people a helper that builds the whole thing",
+     "facts": "The Neuron's December 9 digest reported that Canva's Cora, an agent that builds full projects in Canva's editor, is rolling out to Free and Pro users worldwide. Roblox is expanding Build AI game creation to eligible, age-verified US players aged nine and older; earlier rollouts saw more than 1.3 million players use Build and over 300,000 games published. A wider global rollout is planned for 2027.",
+     "take": "More people making things is a lovely thing. Your own voice and the care you put in are what make yours yours."
+    },
+    "sharp": {
+     "title": "EVERYONE'S GETTING AN AI THAT BUILDS THE WHOLE PROJECT. Canva, Roblox, same day",
+     "facts": "December 9, per The Neuron: Canva's Cora builds full projects in Canva's editor, rolling out to Free and Pro users worldwide. Roblox Build AI game creation goes to eligible, age-verified US players aged nine and up. Earlier rollouts: 1.3 million-plus players used Build, 300,000-plus games published. Wider global rollout planned for 2027.",
+     "take": "A flood of instant projects! Stand out with something no prompt can hand out: your voice, your world, your people."
+    },
+    "crusade": {
+     "title": "Behold, Canva and Roblox bestow engines that build the whole work at a word",
+     "facts": "And The Neuron reported on the ninth day of December that Canva's Cora, an agent which buildeth full projects in the editor of Canva, goeth forth to Free and Pro users throughout the world. And Roblox extendeth Build AI game creation unto eligible, age-verified players of America, nine years old and above; whereas in earlier rollouts more than 1.3 million players used Build, and over 300,000 games were published. A wider rollout is planned for 2027.",
+     "take": "When the works are many, let thine be marked by thy voice and thy world and thy people, which no engine can furnish of itself."
+    },
+    "watchtower": {
+     "title": "Canva AND Roblox, SAME DAY, both selling you an AI that builds everything. Wake up",
+     "facts": "December 9, The Neuron digest: Canva's Cora builds full projects in Canva's editor for Free and Pro users worldwide. Roblox extends Build AI game creation to eligible, age-verified US players aged nine and older. Earlier rollouts: more than 1.3 million players used Build and over 300,000 games were published. Wider global rollout planned for 2027.",
+     "take": "Two companies, one news cycle, zero secret meetings that I can prove. Build your own voice and world, citizen, because that part they can't automate."
+    },
+    "brooklyn": {
+     "title": "Canva and Roblox both droppin' AI that builds the whole thing for ya, bet",
+     "facts": "Dec 9, The Neuron: Canva's Cora builds full projects in the Canva editor, rollin' out to Free and Pro users worldwide. Roblox Build AI game creation goin' to eligible, age-verified US players nine and up. Earlier rollouts: 1.3 million-plus players used Build, 300,000-plus games published. Global rollout planned for 2027.",
+     "take": "More folks makin' stuff means more noise, fam. Win with ya own voice, ya world, and ya people, that's what a prompt can't fake."
+    }
+   }
+  },
+  {
+   "kicker": "Game Awards",
+   "title": "Game Awards voting closes today as GTA VI leads the 2026 nominations with eight",
+   "facts": "Gematsu reported on November 17 that nominees were chosen by a jury of more than 160 outlets, with Grand Theft Auto VI leading with eight nominations, CONTROL Resonant and Resident Evil Requiem at six each, and Phantom Blade Zero at five. Voting ends December 9 at 6 p.m. PT, and the ceremony airs live December 10 from the Peacock Theater in Los Angeles.",
+   "take": "Showcase weeks are crowded, and small teams get noticed by being clear and consistent, not by shouting over the biggest names. Indie builders can study how the nominees present themselves and time their own reveals with care.",
+   "tone": "steady",
+   "srcs": [
+    {
+     "t": "Gematsu: The Game Awards 2026 nominees announced",
+     "u": "https://gematsu.com/2026/11/the-game-awards-2026-nominees-announced"
+    }
+   ],
+   "breaking": false,
+   "tones": {
+    "steady": {
+     "title": "Game Awards voting closes today as GTA VI leads the 2026 nominations with eight",
+     "facts": "Gematsu reported on November 17 that nominees were chosen by a jury of more than 160 outlets, with Grand Theft Auto VI leading with eight nominations, CONTROL Resonant and Resident Evil Requiem at six each, and Phantom Blade Zero at five. Voting ends December 9 at 6 p.m. PT, and the ceremony airs live December 10 from the Peacock Theater in Los Angeles.",
+     "take": "Showcase weeks are crowded, and small teams get noticed by being clear and consistent, not by shouting over the biggest names. Indie builders can study how the nominees present themselves and time their own reveals with care."
+    },
+    "hearth": {
+     "title": "Game Awards night is almost here, and GTA VI leads the nominees",
+     "facts": "Gematsu reported on November 17 that a jury of more than 160 outlets picked the nominees, with Grand Theft Auto VI at eight nominations, CONTROL Resonant and Resident Evil Requiem at six each, and Phantom Blade Zero at five. Voting ends December 9 at 6 p.m. PT, and the show airs live December 10 from the Peacock Theater in Los Angeles.",
+     "take": "A big night for the whole games community. Small teams can enjoy it and learn from how the nominees present their work."
+    },
+    "sharp": {
+     "title": "GAME AWARDS VOTING CLOSES TODAY. GTA VI leads with EIGHT",
+     "facts": "Gematsu, November 17: jury of 160-plus outlets. Grand Theft Auto VI leads with eight nominations. CONTROL Resonant and Resident Evil Requiem: six each. Phantom Blade Zero: five. Voting ends December 9, 6 p.m. PT. Live ceremony December 10, Peacock Theater, Los Angeles.",
+     "take": "Indie teams, the spotlight is crowded! Be clear and consistent, and time your reveals on purpose."
+    },
+    "crusade": {
+     "title": "Lo, the voting for the Game Awards endeth this day, and GTA VI leadeth with eight",
+     "facts": "And Gematsu reported on the seventeenth day of November that a jury of more than one hundred and sixty outlets had named the nominees, Grand Theft Auto VI leading with eight, CONTROL Resonant and Resident Evil Requiem with six apiece, and Phantom Blade Zero with five. The voting endeth on the ninth day of December at 6 p.m. Pacific, and the ceremony shall be broadcast live on the tenth from the Peacock Theater in Los Angeles.",
+     "take": "In a crowded hall the humble are heard by plain speech and steady works. Study how the nominees present themselves, and time thy reveals wisely."
+    },
+    "watchtower": {
+     "title": "The Game Awards: 160 outlets, ONE jury, GTA VI leads. Who picked the jury?! (Gematsu did not say)",
+     "facts": "Gematsu, November 17: nominees selected by a jury of more than 160 outlets. Grand Theft Auto VI: eight nominations. CONTROL Resonant and Resident Evil Requiem: six each. Phantom Blade Zero: five. Voting ends December 9 at 6 p.m. PT; live ceremony December 10 at the Peacock Theater in Los Angeles.",
+     "take": "It's an awards show with a public ballot, which is exactly what they'd want me to say. Indies, stay clear and consistent and time your reveals."
+    },
+    "brooklyn": {
+     "title": "Game Awards voting closes today, GTA VI up front with eight noms, no cap",
+     "facts": "Gematsu, Nov 17: nominees picked by a jury of 160-plus outlets. GTA VI leads with eight noms. CONTROL Resonant and Resident Evil Requiem got six each, Phantom Blade Zero five. Voting ends Dec 9 at 6 p.m. PT, live show Dec 10 from the Peacock Theater in LA.",
+     "take": "Big week, loud room, indie fam. Keep ya message clean and time ya reveal smart."
+    }
+   }
+  }
+ ]
+}
